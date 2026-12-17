@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="100%" role="img" aria-label="Animated Cyber Signal Bus Divider">
+  <defs>
+    <filter id="divGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="divLeftPath" d="M 24 24.0 L 220 24.0 L 240 15.0 L 420 15.0 L 440 24.0 L 570 24.0"/>
+    <path id="divRightPath" d="M 1176 24.0 L 980 24.0 L 960 15.0 L 780 15.0 L 760 24.0 L 630 24.0"/>
+  </defs>
+
+  <!-- Base PCB Traces -->
+  <path d="M 24 24.0 L 220 24.0 L 240 15.0 L 420 15.0 L 440 24.0 L 570 24.0" fill="none" stroke="#1f2b40" stroke-width="2"/>
+  <path d="M 1176 24.0 L 980 24.0 L 960 15.0 L 780 15.0 L 760 24.0 L 630 24.0" fill="none" stroke="#1f2b40" stroke-width="2"/>
+  <path d="M 80 34.0 L 340 34.0 L 356 24.0" fill="none" stroke="#1f2b40" stroke-width="1.2"/>
+  <path d="M 1120 34.0 L 860 34.0 L 844 24.0" fill="none" stroke="#1f2b40" stroke-width="1.2"/>
+
+  <!-- Subtle Glow Overlay -->
+  <path d="M 24 24.0 L 220 24.0 L 240 15.0 L 420 15.0 L 440 24.0 L 570 24.0" fill="none" stroke="#00f5ff" stroke-width="1" stroke-opacity="0.35"/>
+  <path d="M 1176 24.0 L 980 24.0 L 960 15.0 L 780 15.0 L 760 24.0 L 630 24.0" fill="none" stroke="#ff2a85" stroke-width="1" stroke-opacity="0.35"/>
+
+  <!-- PCB Via Nodes -->
+  <circle cx="24" cy="24.0" r="3" fill="#00f5ff" opacity="0.7"/>
+  <circle cx="1176" cy="24.0" r="3" fill="#ff2a85" opacity="0.7"/>
+  <circle cx="80" cy="34.0" r="2.2" fill="#bb9af7" opacity="0.6"/>
+  <circle cx="1120" cy="34.0" r="2.2" fill="#bb9af7" opacity="0.6"/>
+
+  <!-- Animated Light Packets Traveling Toward Core -->
+  <circle r="3.8" fill="#00f5ff" filter="url(#divGlow)">
+    <animateMotion dur="2.6s" repeatCount="indefinite">
+      <mpath href="#divLeftPath"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3.8" fill="#ff2a85" filter="url(#divGlow)">
+    <animateMotion dur="2.6s" repeatCount="indefinite">
+      <mpath href="#divRightPath"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Central Pulsing Hexagonal Prism -->
+  <g transform="translate(600, 24.0)">
+    <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#0f1624" stroke="#bb9af7" stroke-width="1.6" filter="url(#divGlow)">
+      <animate attributeName="stroke" values="#00f5ff;#bb9af7;#ff2a85;#00f5ff" dur="4s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-8 7,-4 7,4 0,8 -7,4 -7,-4" fill="#00f5ff" fill-opacity="0.75">
+      <animate attributeName="fill-opacity" values="0.35;0.95;0.35" dur="2s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+</svg>
