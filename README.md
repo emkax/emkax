@@ -134,7 +134,7 @@
 </table>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=emkax&bg_color=0d1117&color=00f5ff&line=bb9af7&point=ff2a85&area=true&area_color=00f5ff&hide_border=false&border_color=1f2b40&radius=12" alt="emkax Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=emkax&bg_color=0d1117&color=00f5ff&line=bb9af7&point=ff2a85&area=true&area_color=00f5ff&hide_border=false&border_color=1f2b40&radius=12" alt="emkax Contribution Activity Graph" width="100%" />
 </p>
 
 <img src="./assets/divider-pulse.svg" alt="Signal Bus Divider" width="100%" />
